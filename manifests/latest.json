@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:01:33.352Z",
+  "updatedAt": "2027-01-01T12:01:12.649Z",
   "full": {
     "tag": "snapshot-20270101-1045-monthly",
     "releaseTag": "snapshot-20270101",
@@ -134,57 +134,57 @@
     }
   },
   "hourly": {
-    "tag": "snapshot-20270101-1900-hourly",
+    "tag": "snapshot-20270101-2000-hourly",
     "releaseTag": "snapshot-20270101",
-    "bundleUrl": "https://github.com/chaoer/aihot-mirror-data/releases/download/snapshot-20270101/hourly-1900.tar.gz",
-    "bundleSha256": "80f7d3d08a848d528c9ffed1923c09e7d0a3ff5f1e298764c87e8261693cec5d",
+    "bundleUrl": "https://github.com/chaoer/aihot-mirror-data/releases/download/snapshot-20270101/hourly-2000.tar.gz",
+    "bundleSha256": "5a65c10d4b19cd81e318db6ad394feca79512edae8c20858662712236e1633a6",
     "manifest": {
       "packageVersion": 2,
       "mode": "hourly",
-      "snapshotAt": "2027-01-01T11:00:24.803Z",
+      "snapshotAt": "2027-01-01T12:00:21.054Z",
       "appVersion": "e23b374",
       "schemaHead": "0171_notify_targets_kind_drop_dingtalk_check.sql",
       "windowDays": 180,
       "windowHours": 24,
-      "windowStart": "2026-12-31T11:00:24.803Z",
-      "windowEnd": "2027-01-01T11:00:24.803Z",
+      "windowStart": "2026-12-31T12:00:21.054Z",
+      "windowEnd": "2027-01-01T12:00:21.054Z",
       "dailyReady": true,
       "counts": {
         "sources": 68,
-        "articles": 10324,
-        "analyses": 15490,
+        "articles": 10303,
+        "analyses": 15499,
         "grouping_overrides": 0,
-        "stories": 7821,
+        "stories": 7818,
         "story_aliases": 169,
         "story_links": 70,
-        "story_digests": 10699,
-        "facts": 8384,
-        "fact_articles": 10234,
-        "story_signals": 9482,
-        "story_heat_hourly": 64095,
+        "story_digests": 10693,
+        "facts": 8379,
+        "fact_articles": 10225,
+        "story_signals": 9474,
+        "story_heat_hourly": 64651,
         "hot_rankings": 7,
-        "publications": 8772,
+        "publications": 8755,
         "translations": 0,
         "quote_translations": 0,
         "reports": 104,
-        "pool_search": 10116,
+        "pool_search": 10104,
         "tombstones": 0
       },
       "files": [
         {
           "path": "tables/sources.jsonl.zst",
-          "sha256": "f2e5d62fd56c8baf52e17ea6ae050538495e3e88b19bfa6f8493d2112e2baaec",
-          "bytes": 4515
+          "sha256": "1752ff3dff64dc0f941370e7ecf8dff2b78c7d129c73525135376909eff8acf3",
+          "bytes": 4488
         },
         {
           "path": "tables/articles.jsonl.zst",
-          "sha256": "ecc89db40582f0cf66a3ed9665f5b2b111455f232aa2fc95d295483b6208e309",
-          "bytes": 7190310
+          "sha256": "96e76f7fd7c2143a91495545c2f5195caa2981e279f5e1f879df50b08d83fadb",
+          "bytes": 7175448
         },
         {
           "path": "tables/analyses.jsonl.zst",
-          "sha256": "d9be8e282ded2564d0008b15ed23474a146e73bca5d546ec2ca53ff505ac9c49",
-          "bytes": 1921177
+          "sha256": "526eebd4368a30a336a8bdf8836841978baefeb4ea797c7163d2fe6950ba01e6",
+          "bytes": 1919869
         },
         {
           "path": "tables/grouping_overrides.jsonl.zst",
@@ -193,8 +193,8 @@
         },
         {
           "path": "tables/stories.jsonl.zst",
-          "sha256": "d379d45307e2b211942f72c6ee583249cfdee7abd7ecc1c992191d8f2d15786a",
-          "bytes": 2202840
+          "sha256": "6beef6b1edde6f75a0f649a44173b83beb38db8537e27df101e86d1a5f6fb3d2",
+          "bytes": 2201742
         },
         {
           "path": "tables/story_aliases.jsonl.zst",
@@ -208,38 +208,38 @@
         },
         {
           "path": "tables/story_digests.jsonl.zst",
-          "sha256": "4bff00da44d950b91fe4779fc2b4b6bf03085822a05ba22a33e1d141b1e4c4fd",
-          "bytes": 2826858
+          "sha256": "9d2283c6c484fe0cfb59a396730bc4e5d46fbb8599b408ca8ca3a98f154b0c68",
+          "bytes": 2825285
         },
         {
           "path": "tables/facts.jsonl.zst",
-          "sha256": "709388354d732e833f0ab90695bc32178bf80c3ad5a3f78a5bf283e122c44e3d",
-          "bytes": 927765
+          "sha256": "eed35c222bac23f19da63910fa48e38b2648fc9b13aaa5fddede73349e58763a",
+          "bytes": 927224
         },
         {
           "path": "tables/fact_articles.jsonl.zst",
-          "sha256": "bbad2079921bdfb9519699cf27f1eb795887ab5471008cda4cb63b9b8716d40a",
-          "bytes": 977076
+          "sha256": "a3f373432f8add4cb4373b3d1c26502c73b54fe5a58278bb8633967b5f5bd04d",
+          "bytes": 976118
         },
         {
           "path": "tables/story_signals.jsonl.zst",
-          "sha256": "b45cdc0c76143c66c855297ad048e50129bb2a88742e5d554c3bd88dc17f047e",
-          "bytes": 243711
+          "sha256": "7a445313f791c4b92c3454fb052f5e330cdac02d89a5263b28ab1fa07ae34804",
+          "bytes": 243479
         },
         {
           "path": "tables/story_heat_hourly.jsonl.zst",
-          "sha256": "520d98dae91af2e6e6f68ee6106bf8ca185ac43d31e9a7f7d9b115de4f695a47",
-          "bytes": 132554
+          "sha256": "b1acc44a31779a902eb8822b07027ee20d5c195bf21ba925a6be25d4e6633f9c",
+          "bytes": 133062
         },
         {
           "path": "tables/hot_rankings.jsonl.zst",
-          "sha256": "ace750f0b4d0ceaa75a30bd0393a75256a4ea0698950e60230fe5d7d5324e033",
-          "bytes": 3341
+          "sha256": "449da0d78b388e2f5b1c15ccabc44ab5fbf007b75dcdff78be04188d62d04d36",
+          "bytes": 3594
         },
         {
           "path": "tables/publications.jsonl.zst",
-          "sha256": "7fc668555886f9e7eb27aa1e92a60dfb0ab1a482b84db0f956349f8e09bddb1d",
-          "bytes": 3808480
+          "sha256": "532dbf3d74e64fce7bce0d6e9e7a90cf79e77cf1d0f53813ef1dda901416ccbc",
+          "bytes": 3803785
         },
         {
           "path": "tables/translations.jsonl.zst",
@@ -258,8 +258,8 @@
         },
         {
           "path": "tables/pool_search.jsonl.zst",
-          "sha256": "b2951497cd28e09978d7d169635143dead579fd2f316996721d6d126d73366c4",
-          "bytes": 2247153
+          "sha256": "3d3ae4d91fb69b91a8df28a7f97f554966f821163d6a4f373d6af3955426c6db",
+          "bytes": 2244261
         },
         {
           "path": "tombstones.jsonl.zst",
